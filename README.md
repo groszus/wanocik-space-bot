@@ -1,5 +1,11 @@
 # wanocik.space bot
 uniwersalny ai slop wypychany klientom w cenie >100zł
+<br>
+nie wiem co ma ta licencja jak nawet jej nie uwzglednil w zipie
+<br>
+<img width="391" height="96" alt="image" src="https://github.com/user-attachments/assets/1c2cfff5-6db2-4b35-ab18-647271102ae8" />
+<br>
+<img width="189" height="136" alt="image" src="https://github.com/user-attachments/assets/2c21a054-0cf4-44d5-bfc6-b431644e72ea" />
 <br><br>
 <img width="249" height="548" alt="image" src="https://github.com/user-attachments/assets/f68c660a-c438-47af-ba0e-99b345c12955" />
 <br>
